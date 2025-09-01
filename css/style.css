@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color: #f5f1ef;
+}
+.circle{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    position: relative;
+    background: conic-gradient(from 20deg, #af7e76 calc(var(--percent)*100%),#fcefeb 0);
+}
+.circle::before{
+    content: "";
+    position: absolute;
+    background-color: white;
+    top: 25%;
+    left: 25%;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    
+}
+.rect1{
+    height: 8px;
+    border-radius:8px ;
+    background-color: #fcefeb;
+}
+.rect2{
+    width: calc(var(--perc)*100%);
+    height: 8px;
+    border-radius:8px ;
+    background-color: #8D645D;
+    
+}
+.small-circle{
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #8D645D;
+    margin-top: 4px;
+}
+.small-circle2{
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #f8dfd7;
+    margin-top: 4px;
+}
+.colu1{
+    background-color:#8D645D ;
+    height:calc(var(--per)*100%);
+    width: 21px;
+    border-radius: 4px;
+}
+.colu2{
+    background-color:#f8dfd7 ;
+    height:calc(var(--per)*100%);
+    width: 21px;
+    border-radius: 4px;
+}
+@media screen and (max-width: 230px) {
+    .circle{
+        width: 50px;
+        height: 50px;
+    }
+    .circle::before{
+        width: 25px;
+        height: 25px;
+    }
+    .colu1,.colu2{
+        width: 100%;
+    }
+}
+@media screen and (max-width: 570px) {
+    .colu1,.colu2{
+        width: 10px;
+    }
+}
+@media screen and (max-width: 370px) {
+    .colu1,.colu2{
+        width: 5px;
+    }
+}
